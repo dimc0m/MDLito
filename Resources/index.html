@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+<script defer src="language.js"></script><script defer src="marked.js"></script><script defer src="engine.js"></script><script defer src="app.js"></script>
+<title>MDLito</title></head>
+<body data-view="read" data-kind="md">
+<header>
+  <div class="cluster">
+    <button id="open" data-icon="folder" data-tip="open" data-shortcut="⌘O"></button>
+    <button id="outline" data-icon="outline" data-tip="outline" data-shortcut="⌘⇧O"></button>
+    <i class="line"></i>
+    <button id="kind" class="withText" aria-haspopup="menu" data-tip="kind"></button>
+  </div>
+  <div id="metrics">
+    <span><b id="chars">0</b> <span data-label="withSpaces"></span></span><i></i>
+    <span><b id="solid">0</b> <span data-label="noSpaces"></span></span><i></i>
+    <span id="time"><span data-icon="clock"></span><b id="minutes">0</b></span>
+  </div>
+  <div class="cluster">
+    <div id="views" class="cluster" role="group" data-aria="view">
+      <button data-icon="book" data-view="read" data-tip="read" data-shortcut="⌘1"></button>
+      <button data-icon="pen" data-view="edit" data-tip="edit" data-shortcut="⌘2"></button>
+      <button data-icon="split" data-view="split" data-tip="split" data-shortcut="⌘3"></button>
+    </div>
+    <button data-icon="search" id="search" data-tip="find" data-shortcut="⌘F"></button>
+    <button data-icon="more" id="more" data-tip="settings" aria-haspopup="menu"></button>
+  </div>
+</header>
+<div id="controls">
+  <div id="format" class="cluster"></div>
+  <div id="delivery" class="cluster">
+    <button id="limit"></button>
+    <div id="copyGroup" class="cluster"><button id="copy" class="withText"></button><button id="options" data-icon="down" data-tip="copyFormats"></button></div>
+  </div>
+</div>
+<div id="info" hidden></div>
+<div id="findbar" hidden>
+  <span data-icon="search"></span><input id="query" type="text" spellcheck="false" data-hint="findIn" autocomplete="off" data-aria="find">
+  <span id="matches"></span><button id="prev" data-icon="up" data-tip="prev" data-shortcut="⇧↵"></button><button id="next" data-icon="down" data-tip="next" data-shortcut="↵"></button>
+  <button id="endFind" data-icon="x" data-tip="close" data-shortcut="Esc"></button>
+</div>
+<main>
+  <aside hidden><h3><span data-label="outline"></span></h3><nav></nav></aside>
+  <div id="workspace">
+    <div id="editor">
+      <textarea id="source" data-hint="write" data-aria="source" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"></textarea>
+      <div id="start" hidden>
+        <div class="wordmark" aria-label="MDLito" role="img"></div>
+        <h1><span data-label="new"></span></h1>
+        <p><span data-label="start"></span></p>
+        <div class="cluster"><button class="withText primary" id="pick" data-icon="folder"><span data-label="open"></span></button><button class="withText secondary" id="startPost" data-icon="plane"><span data-label="tgPost"></span></button></div>
+      </div>
+    </div>
+    <div id="divider" data-tip="resize"></div>
+    <div id="preview" tabindex="0" data-aria="preview"><article></article></div>
+  </div>
+</main>
+<div id="menu" role="menu" hidden></div>
+<div id="toast" hidden role="status"></div>
+<dialog id="modal"><form id="dialogForm">
+  <h2></h2><div id="fields"></div><div class="cluster"><button type="button" class="secondary" id="cancel"><span data-label="cancel"></span></button><button type="submit" class="primary" id="accept"><span data-label="insert"></span></button></div>
+</form></dialog>
+</body></html>
