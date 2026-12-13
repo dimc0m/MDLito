@@ -1,0 +1,6 @@
+* text=auto
+*.command text eol=lf
+*.swift text eol=lf
+*.png binary
+*.icns binary
+Resources/marked.js -text linguist-vendored

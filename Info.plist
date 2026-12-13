@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>MDLito</string>
+<key>CFBundleDisplayName</key><string>MDLito</string>
+<key>CFBundleIdentifier</key><string>com.saptsov.MDLito</string>
+<key>CFBundleExecutable</key><string>MDLito</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleDevelopmentRegion</key><string>en</string>
+<key>CFBundleLocalizations</key><array><string>ru</string><string>en</string><string>es</string><string>de</string><string>fr</string><string>it</string><string>pt-BR</string><string>uk</string><string>tr</string><string>id</string><string>hi</string><string>uz-Latn</string><string>kk</string><string>ms</string><string>zh-Hans</string><string>ja</string><string>ko</string><string>ro-MD</string><string>ky</string><string>ka</string><string>hy</string><string>be</string></array>
+<key>CFBundleShortVersionString</key><string>1.2.1</string>
+<key>CFBundleVersion</key><string>4</string>
+<key>CFBundleIconFile</key><string>MDLito</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSHumanReadableCopyright</key><string>© 2026 MDLito contributors · GPL-3.0-only</string>
+<key>CFBundleDocumentTypes</key><array><dict>
+<key>CFBundleTypeName</key><string>Markdown</string>
+<key>CFBundleTypeRole</key><string>Editor</string>
+<key>LSHandlerRank</key><string>Alternate</string>
+<key>NSDocumentClass</key><string>MDLitoDocument</string>
+<key>CFBundleTypeExtensions</key><array><string>md</string><string>markdown</string><string>mdown</string><string>mkd</string><string>mkdn</string></array>
+<key>LSItemContentTypes</key><array><string>net.daringfireball.markdown</string></array>
+</dict></array>
+<key>UTImportedTypeDeclarations</key><array><dict>
+<key>UTTypeIdentifier</key><string>net.daringfireball.markdown</string>
+<key>UTTypeDescription</key><string>Markdown</string>
+<key>UTTypeConformsTo</key><array><string>public.plain-text</string></array>
+<key>UTTypeTagSpecification</key><dict>
+<key>public.filename-extension</key><array><string>md</string><string>markdown</string><string>mdown</string><string>mkd</string><string>mkdn</string></array>
+<key>public.mime-type</key><string>text/markdown</string>
+</dict></dict></array>
+</dict></plist>
